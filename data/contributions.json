@@ -1,9 +1,9 @@
 {
  "username": "JerryOffiicial",
- "fetched_at": "2026-12-30T06:17:21+00:00",
- "total": 1582,
- "current_streak": 85,
- "longest_streak": 85,
+ "fetched_at": "2026-12-31T06:14:23+00:00",
+ "total": 1590,
+ "current_streak": 86,
+ "longest_streak": 86,
  "best_day": {
   "date": "2026-07-18",
   "count": 29
@@ -21,7 +21,7 @@
   "2026-09": 128,
   "2026-10": 127,
   "2026-11": 152,
-  "2026-12": 114
+  "2026-12": 122
  },
  "days": [
   {
@@ -1861,6 +1861,11 @@
   },
   {
    "date": "2026-12-30",
+   "level": 2,
+   "count": 8
+  },
+  {
+   "date": "2026-12-31",
    "level": 0,
    "count": 0
   }
